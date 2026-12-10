@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- index.html：画面の部品。見た目は style.css、動きは app.js -->
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API チャット練習</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>API チャット練習</h1>
+
+  <!-- どの AI を使うか -->
+  <label>動かし方：
+    <select id="mode">
+      <option value="sample">見本モード（キー不要）</option>
+      <option value="gemini">Gemini（無料枠）</option>
+      <option value="claude">Claude（有料・あとで）</option>
+    </select>
+  </label>
+  <p class="note">※ 本当の名前や、実在の人の情報は入れないでください。</p>
+
+  <!-- キーワードの欄 -->
+  <div id="keywords-area">
+    <button id="keyword-button" type="button">キーワードにする</button>
+    <div id="keywords">（まだありません）</div>
+  </div>
+
+  <!-- 会話がここに出る -->
+  <div id="log"></div>
+
+  <!-- 入力欄と送信ボタン -->
+  <form id="form">
+    <input id="text" type="text" placeholder="ここに書いて送信" autocomplete="off">
+    <button type="submit">送信</button>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>
